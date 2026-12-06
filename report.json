@@ -85,26 +85,26 @@
       },
       {
         "name": "BTC",
-        "value": "$44,877",
+        "value": "$43,557",
         "currency": "USD",
-        "d1": "-1.08%",
-        "d1_dir": "down",
-        "d7": "-24.36%",
+        "d1": "+1.20%",
+        "d1_dir": "up",
+        "d7": "-27.36%",
         "d7_dir": "down",
-        "ytd": "-48.76%",
+        "ytd": "-50.26%",
         "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/bitcoin",
         "source_name": "CoinGecko"
       },
       {
         "name": "ETH",
-        "value": "$1,403",
+        "value": "$1,388",
         "currency": "USD",
-        "d1": "-0.63%",
-        "d1_dir": "down",
-        "d7": "-14.76%",
+        "d1": "+4.45%",
+        "d1_dir": "up",
+        "d7": "-16.14%",
         "d7_dir": "down",
-        "ytd": "-52.75%",
+        "ytd": "-53.28%",
         "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/ethereum",
         "source_name": "CoinGecko"
@@ -116,7 +116,7 @@
         "raw_last": 3783.300048828125,
         "d1": "+0.33%",
         "d1_dir": "neutral",
-        "d7": "+3.95%",
+        "d7": "+3.21%",
         "d7_dir": "up",
         "ytd": "-12.62%",
         "ytd_dir": "down",
@@ -125,29 +125,29 @@
       },
       {
         "name": "Srebro",
-        "value": "$45.68",
+        "value": "$46.12",
         "currency": "USD",
-        "raw_last": 45.68299865722656,
-        "d1": "-0.53%",
-        "d1_dir": "down",
-        "d7": "+5.83%",
+        "raw_last": 46.12300109863281,
+        "d1": "+0.43%",
+        "d1_dir": "neutral",
+        "d7": "+7.47%",
         "d7_dir": "up",
-        "ytd": "-35.25%",
+        "ytd": "-34.63%",
         "ytd_dir": "down",
         "source_url": "https://finance.yahoo.com/quote/SI=F",
         "source_name": "Yahoo Finance"
       },
       {
         "name": "Miedź",
-        "value": "$5.58",
+        "value": "$5.66",
         "currency": "USD",
-        "raw_last": 5.578000068664551,
-        "d1": "-0.71%",
-        "d1_dir": "down",
-        "d7": "+1.11%",
+        "raw_last": 5.6554999351501465,
+        "d1": "+0.67%",
+        "d1_dir": "up",
+        "d7": "+3.54%",
         "d7_dir": "up",
-        "ytd": "-1.10%",
-        "ytd_dir": "down",
+        "ytd": "+0.27%",
+        "ytd_dir": "neutral",
         "source_url": "https://finance.yahoo.com/quote/HG=F",
         "source_name": "Yahoo Finance"
       },
@@ -158,8 +158,8 @@
         "raw_last": 83.1500015258789,
         "d1": "-1.43%",
         "d1_dir": "down",
-        "d7": "+0.08%",
-        "d7_dir": "neutral",
+        "d7": "+0.91%",
+        "d7_dir": "up",
         "ytd": "+45.06%",
         "ytd_dir": "up",
         "source_url": "https://finance.yahoo.com/quote/CL=F",
@@ -489,49 +489,49 @@
           {
             "name": "AIXA",
             "sym": "AIXA.DE",
-            "value": "€29.51",
+            "value": "€28.68",
             "currency": "EUR",
-            "d1": "+2.89%",
-            "d1_dir": "up"
+            "d1": "-2.81%",
+            "d1_dir": "down"
           },
           {
             "name": "SMHN",
             "sym": "SMHN.DE",
-            "value": "€46.50",
+            "value": "€44.94",
             "currency": "EUR",
-            "d1": "+2.79%",
-            "d1_dir": "up"
+            "d1": "-3.35%",
+            "d1_dir": "down"
           },
           {
             "name": "IFX",
             "sym": "IFX.DE",
-            "value": "€47.86",
+            "value": "€47.03",
             "currency": "EUR",
-            "d1": "+4.66%",
-            "d1_dir": "up"
+            "d1": "-1.73%",
+            "d1_dir": "down"
           },
           {
             "name": "ASM",
             "sym": "ASM.AS",
-            "value": "€663.00",
+            "value": "€633.00",
             "currency": "EUR",
-            "d1": "+3.56%",
-            "d1_dir": "up"
+            "d1": "-4.52%",
+            "d1_dir": "down"
           },
           {
             "name": "TPE",
             "sym": "TPE.DE",
-            "value": "€26.08",
+            "value": "€25.34",
             "currency": "EUR",
-            "d1": "+3.00%",
-            "d1_dir": "up"
+            "d1": "-2.84%",
+            "d1_dir": "down"
           }
         ],
-        "d1": "-4.12%",
+        "d1": "-5.73%",
         "d1_dir": "down",
-        "d7": "+4.52%",
+        "d7": "+3.70%",
         "d7_dir": "up",
-        "ytd": "+37.52%",
+        "ytd": "+36.58%",
         "ytd_dir": "up",
         "source_url": null,
         "source_name": "Yahoo Finance (koszyk)"
@@ -618,6 +618,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-05T07:08:15.901Z",
-  "updatedAtPL": "5.12.2026, 08:08:15"
+  "updatedAt": "2026-12-06T07:08:15.862Z",
+  "updatedAtPL": "6.12.2026, 08:08:15"
 }
