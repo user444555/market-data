@@ -85,26 +85,26 @@
       },
       {
         "name": "BTC",
-        "value": "$49,745",
+        "value": "$48,911",
         "currency": "USD",
-        "d1": "+1.10%",
-        "d1_dir": "up",
-        "d7": "+8.81%",
+        "d1": "-1.91%",
+        "d1_dir": "down",
+        "d7": "+3.97%",
         "d7_dir": "up",
-        "ytd": "-43.20%",
+        "ytd": "-44.15%",
         "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/bitcoin",
         "source_name": "CoinGecko"
       },
       {
         "name": "ETH",
-        "value": "$1,573",
+        "value": "$1,558",
         "currency": "USD",
-        "d1": "+0.82%",
-        "d1_dir": "up",
-        "d7": "+3.87%",
-        "d7_dir": "up",
-        "ytd": "-47.02%",
+        "d1": "-1.89%",
+        "d1_dir": "down",
+        "d7": "-0.35%",
+        "d7_dir": "neutral",
+        "ytd": "-47.55%",
         "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/ethereum",
         "source_name": "CoinGecko"
@@ -513,10 +513,10 @@
           {
             "name": "ASM",
             "sym": "ASM.AS",
-            "value": "€617.20",
+            "value": "€623.20",
             "currency": "EUR",
-            "d1": "-0.45%",
-            "d1_dir": "neutral"
+            "d1": "+0.97%",
+            "d1_dir": "up"
           },
           {
             "name": "TPE",
@@ -527,11 +527,11 @@
             "d1_dir": "down"
           }
         ],
-        "d1": "-1.12%",
+        "d1": "-1.05%",
         "d1_dir": "down",
-        "d7": "-5.40%",
+        "d7": "-5.36%",
         "d7_dir": "down",
-        "ytd": "+41.13%",
+        "ytd": "+41.19%",
         "ytd_dir": "up",
         "source_url": null,
         "source_name": "Yahoo Finance (koszyk)"
@@ -618,6 +618,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-25T07:08:15.837Z",
-  "updatedAtPL": "25.12.2026, 08:08:15"
+  "updatedAt": "2026-12-26T07:08:16.002Z",
+  "updatedAtPL": "26.12.2026, 08:08:16"
 }
