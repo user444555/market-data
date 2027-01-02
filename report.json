@@ -85,27 +85,27 @@
       },
       {
         "name": "BTC",
-        "value": "$49,327",
+        "value": "$46,903",
         "currency": "USD",
-        "d1": "-0.01%",
-        "d1_dir": "neutral",
-        "d7": "-1.07%",
+        "d1": "-0.93%",
+        "d1_dir": "down",
+        "d7": "-4.87%",
         "d7_dir": "down",
-        "ytd": "-0.01%",
-        "ytd_dir": "neutral",
+        "ytd": "-4.92%",
+        "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/bitcoin",
         "source_name": "CoinGecko"
       },
       {
         "name": "ETH",
-        "value": "$1,601",
+        "value": "$1,525",
         "currency": "USD",
-        "d1": "+0.21%",
-        "d1_dir": "neutral",
-        "d7": "+0.83%",
-        "d7_dir": "up",
-        "ytd": "+0.21%",
-        "ytd_dir": "neutral",
+        "d1": "-1.57%",
+        "d1_dir": "down",
+        "d7": "-3.36%",
+        "d7_dir": "down",
+        "ytd": "-4.55%",
+        "ytd_dir": "down",
         "source_url": "https://www.coingecko.com/en/coins/ethereum",
         "source_name": "CoinGecko"
       },
@@ -513,9 +513,9 @@
           {
             "name": "ASM",
             "sym": "ASM.AS",
-            "value": "€623.20",
+            "value": "€625.00",
             "currency": "EUR",
-            "d1": "-0.16%",
+            "d1": "+0.29%",
             "d1_dir": "neutral"
           },
           {
@@ -527,9 +527,9 @@
             "d1_dir": "down"
           }
         ],
-        "d1": "-1.34%",
+        "d1": "-1.31%",
         "d1_dir": "down",
-        "d7": "-2.78%",
+        "d7": "-2.77%",
         "d7_dir": "down",
         "ytd": null,
         "ytd_dir": "neutral",
@@ -618,6 +618,6 @@
       }
     ]
   },
-  "updatedAt": "2027-01-01T07:08:16.021Z",
-  "updatedAtPL": "1.01.2027, 08:08:16"
+  "updatedAt": "2027-01-02T07:08:15.894Z",
+  "updatedAtPL": "2.01.2027, 08:08:15"
 }
